@@ -1,0 +1,23 @@
+[project]
+name = "rag-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.3.32",
+    "dotenv>=0.9.9",
+    "flask>=2.2",
+    "gunicorn>=23.0.0",
+    "langchain>=0.0.300",
+    "langchain-chroma>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.0.4",
+    "langchain-openai>=1.0.2",
+    "langchain-text-splitters>=1.0.0",
+    "langgraph>=1.0.3",
+    "openai>=0.27.0",
+    "pypdf>=3.11.0",
+    "python-multipart>=0.0.6",
+    "tqdm>=4.67.1",
+]
